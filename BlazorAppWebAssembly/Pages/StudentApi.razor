@@ -1,0 +1,40 @@
+﻿@inject HttpClient http
+@page "/student"
+
+<h3>StudentApi Demo</h3>
+
+
+@if (students.Count == 0)
+{
+    <h4>Loading Students....</h4>
+}
+else
+{
+    <table>
+        <tr>
+            <td>ID </td>
+            <td>Student name</td>
+            <td>Department</td>
+        </tr>
+        @foreach (var s in students)
+        {
+            { Console.WriteLine(s.Id); }
+            <tr>
+                <td>@s.Id </td>
+                <td>@s.StudentName</td>
+                <td>@s.Department</td>
+            </tr>
+        }
+    </table>
+}
+@code {
+    List<Student> students = new();
+    Student student = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        students = await http.GetFromJsonAsync<List<Student>>(
+        "http://localhost:5018/api/student");
+        Console.WriteLine(students.Count);
+    }
+}

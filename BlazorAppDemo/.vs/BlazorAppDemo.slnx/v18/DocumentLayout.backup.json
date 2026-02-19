@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\components\\pages\\studentapi.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:components\\pages\\studentapi.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\services\\studentapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:services\\studentapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\models\\studentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:models\\studentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\components\\pages\\student.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:components\\pages\\student.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\blazorappdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:blazorappdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|d:\\shakina\\hcl_training\\training\\csharp\\blazorappdemo\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4D80F25-9A07-B592-B116-77DD2A333E56}|BlazorAppDemo.csproj|solutionrelative:components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentApi.razor",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\StudentApi.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\StudentApi.razor",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\StudentApi.razor",
+              "RelativeToolTip": "Components\\Pages\\StudentApi.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T04:47:45.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentApi.cs",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Models\\StudentApi.cs",
+              "RelativeDocumentMoniker": "Models\\StudentApi.cs",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Models\\StudentApi.cs",
+              "RelativeToolTip": "Models\\StudentApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:37:22.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentApiService.cs",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Services\\StudentApiService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentApiService.cs",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Services\\StudentApiService.cs",
+              "RelativeToolTip": "Services\\StudentApiService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowA0AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:39:16.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.razor",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\Student.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Student.razor",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\Student.razor",
+              "RelativeToolTip": "Components\\Pages\\Student.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T04:12:44.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T04:31:33.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:04:56.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BlazorAppDemo.csproj",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\BlazorAppDemo.csproj",
+              "RelativeDocumentMoniker": "BlazorAppDemo.csproj",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\BlazorAppDemo.csproj",
+              "RelativeToolTip": "BlazorAppDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-16T04:03:57.062Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentService.cs",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Services\\StudentService.cs",
+              "RelativeToolTip": "Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:06:11.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Weather.razor",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T03:52:55.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Components\\App.razor",
+              "ToolTip": "D:\\Shakina\\hcl_training\\training\\csharp\\BlazorAppDemo\\Components\\App.razor",
+              "RelativeToolTip": "Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T03:50:54.703Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
